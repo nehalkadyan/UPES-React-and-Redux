@@ -1,0 +1,126 @@
+{
+   "songs" :  [
+  {
+    "song_name": "Blinding Lights",
+    "artist": "The Weeknd",
+    "song_image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/The_Weeknd_-_Blinding_Lights.png/250px-The_Weeknd_-_Blinding_Lights.png"
+  },
+  {
+    "song_name": "Shape of You",
+    "artist": "Ed Sheeran",
+    "song_image_url": "https://i.pinimg.com/736x/e6/5f/0c/e65f0c6ede57573306205af9dd7a115c.jpg"
+  },
+  {
+    "song_name": "Levitating",
+    "artist": "Dua Lipa",
+    "song_image_url": "https://i1.sndcdn.com/artworks-UfeJxtLLLkCV7fhD-E5Zjow-t1080x1080.jpg"
+  },
+
+    {
+    "song_name": "Believer",
+    "artist": "Imagine Dragons",
+    "song_image_url": "https://a10.gaanacdn.com/gn_img/albums/D0PKLqr3Gl/PKLvml4pWG/size_m.jpg"
+  },
+  {
+    "song_name": "As It Was",
+    "artist": "Harry Styles",
+    "song_image_url": "https://i1.sndcdn.com/artworks-B2jskGiOrzfw7rQz-ncT4qQ-t500x500.jpg"
+  },
+  {
+    "song_name": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "song_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Kid_Laroi_and_Justin_Bieber_-_Stay.png"
+  },
+  {
+    "song_name": "Bad Guy",
+    "artist": "Billie Eilish",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000585893159-qra1pk-t500x500.jpg"
+  },
+  {
+    "song_name": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000679060288-ioegka-t500x500.jpg"
+  },
+
+    {
+    "song_name": "Believer",
+    "artist": "Imagine Dragons",
+    "song_image_url": "https://a10.gaanacdn.com/gn_img/albums/D0PKLqr3Gl/PKLvml4pWG/size_m.jpg"
+  },
+  {
+    "song_name": "As It Was",
+    "artist": "Harry Styles",
+    "song_image_url": "https://i1.sndcdn.com/artworks-B2jskGiOrzfw7rQz-ncT4qQ-t500x500.jpg"
+  },
+  {
+    "song_name": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "song_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Kid_Laroi_and_Justin_Bieber_-_Stay.png"
+  },
+  {
+    "song_name": "Bad Guy",
+    "artist": "Billie Eilish",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000585893159-qra1pk-t500x500.jpg"
+  },
+  {
+    "song_name": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000679060288-ioegka-t500x500.jpg"
+  },
+
+    {
+    "song_name": "Believer",
+    "artist": "Imagine Dragons",
+    "song_image_url": "https://a10.gaanacdn.com/gn_img/albums/D0PKLqr3Gl/PKLvml4pWG/size_m.jpg"
+  },
+  {
+    "song_name": "As It Was",
+    "artist": "Harry Styles",
+    "song_image_url": "https://i1.sndcdn.com/artworks-B2jskGiOrzfw7rQz-ncT4qQ-t500x500.jpg"
+  },
+  {
+    "song_name": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "song_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Kid_Laroi_and_Justin_Bieber_-_Stay.png"
+  },
+  {
+    "song_name": "Bad Guy",
+    "artist": "Billie Eilish",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000585893159-qra1pk-t500x500.jpg"
+  },
+  {
+    "song_name": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000679060288-ioegka-t500x500.jpg"
+  },
+
+    {
+    "song_name": "Believer",
+    "artist": "Imagine Dragons",
+    "song_image_url": "https://a10.gaanacdn.com/gn_img/albums/D0PKLqr3Gl/PKLvml4pWG/size_m.jpg"
+  },
+  {
+    "song_name": "As It Was",
+    "artist": "Harry Styles",
+    "song_image_url": "https://i1.sndcdn.com/artworks-B2jskGiOrzfw7rQz-ncT4qQ-t500x500.jpg"
+  },
+  {
+    "song_name": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "song_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Kid_Laroi_and_Justin_Bieber_-_Stay.png"
+  },
+  {
+    "song_name": "Bad Guy",
+    "artist": "Billie Eilish",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000585893159-qra1pk-t500x500.jpg"
+  },
+  {
+    "song_name": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "song_image_url": "https://i1.sndcdn.com/artworks-000679060288-ioegka-t500x500.jpg"
+  }
+
+]
+
+
+}
